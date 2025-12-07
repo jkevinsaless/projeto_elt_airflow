@@ -1,0 +1,22 @@
+[2025-12-07T03:38:14.358+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-12-07T03:38:14.442+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: elt_projeto_final.bronze_to_silver manual__2025-12-07T03:37:28.981663+00:00 [queued]>
+[2025-12-07T03:38:14.459+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: elt_projeto_final.bronze_to_silver manual__2025-12-07T03:37:28.981663+00:00 [queued]>
+[2025-12-07T03:38:14.460+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2025-12-07T03:38:14.491+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): bronze_to_silver> on 2025-12-07 03:37:28.981663+00:00
+[2025-12-07T03:38:14.501+0000] {standard_task_runner.py:63} INFO - Started process 662 to run task
+[2025-12-07T03:38:14.511+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'elt_projeto_final', 'bronze_to_silver', 'manual__2025-12-07T03:37:28.981663+00:00', '--job-id', '9', '--raw', '--subdir', 'DAGS_FOLDER/car_prices_dag.py', '--cfg-path', '/tmp/tmpe5bsk01f']
+[2025-12-07T03:38:14.515+0000] {standard_task_runner.py:91} INFO - Job 9: Subtask bronze_to_silver
+[2025-12-07T03:38:14.643+0000] {task_command.py:426} INFO - Running <TaskInstance: elt_projeto_final.bronze_to_silver manual__2025-12-07T03:37:28.981663+00:00 [running]> on host 78a1d2badd4f
+[2025-12-07T03:38:14.790+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='aluno' AIRFLOW_CTX_DAG_ID='elt_projeto_final' AIRFLOW_CTX_TASK_ID='bronze_to_silver' AIRFLOW_CTX_EXECUTION_DATE='2025-12-07T03:37:28.981663+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-12-07T03:37:28.981663+00:00'
+[2025-12-07T03:38:14.793+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-12-07T03:38:14.848+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2025-12-07T03:38:14.850+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'python /opt/airflow/src/bronze_to_silver.py']
+[2025-12-07T03:38:14.877+0000] {subprocess.py:86} INFO - Output:
+[2025-12-07T03:38:45.957+0000] {subprocess.py:93} INFO - Lendo dados de: /opt/airflow/data/bronze/car_prices.csv
+[2025-12-07T03:38:45.961+0000] {subprocess.py:93} INFO - Dados salvos com sucesso em: /opt/airflow/data/silver/car_prices_silver.parquet
+[2025-12-07T03:38:46.067+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2025-12-07T03:38:46.078+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-12-07T03:38:50.265+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=elt_projeto_final, task_id=bronze_to_silver, run_id=manual__2025-12-07T03:37:28.981663+00:00, execution_date=20251207T033728, start_date=20251207T033814, end_date=20251207T033850
+[2025-12-07T03:38:51.054+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2025-12-07T03:38:51.179+0000] {taskinstance.py:3498} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-12-07T03:38:51.219+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

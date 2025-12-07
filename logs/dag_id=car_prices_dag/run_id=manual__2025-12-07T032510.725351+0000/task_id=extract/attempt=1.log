@@ -1,0 +1,17 @@
+[2025-12-07T03:26:35.762+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-12-07T03:26:35.815+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: car_prices_dag.extract manual__2025-12-07T03:25:10.725351+00:00 [queued]>
+[2025-12-07T03:26:35.826+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: car_prices_dag.extract manual__2025-12-07T03:25:10.725351+00:00 [queued]>
+[2025-12-07T03:26:35.827+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2025-12-07T03:26:35.852+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): extract> on 2025-12-07 03:25:10.725351+00:00
+[2025-12-07T03:26:35.861+0000] {standard_task_runner.py:63} INFO - Started process 456 to run task
+[2025-12-07T03:26:35.875+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'car_prices_dag', 'extract', 'manual__2025-12-07T03:25:10.725351+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/car_prices_dag.py', '--cfg-path', '/tmp/tmpn81bz5ig']
+[2025-12-07T03:26:35.880+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask extract
+[2025-12-07T03:26:36.282+0000] {task_command.py:426} INFO - Running <TaskInstance: car_prices_dag.extract manual__2025-12-07T03:25:10.725351+00:00 [running]> on host 78a1d2badd4f
+[2025-12-07T03:26:36.438+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='car_prices_dag' AIRFLOW_CTX_TASK_ID='extract' AIRFLOW_CTX_EXECUTION_DATE='2025-12-07T03:25:10.725351+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-12-07T03:25:10.725351+00:00'
+[2025-12-07T03:26:36.440+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-12-07T03:26:36.468+0000] {python.py:237} INFO - Done. Returned value was: None
+[2025-12-07T03:26:36.469+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-12-07T03:26:36.477+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=car_prices_dag, task_id=extract, run_id=manual__2025-12-07T03:25:10.725351+00:00, execution_date=20251207T032510, start_date=20251207T032635, end_date=20251207T032636
+[2025-12-07T03:26:36.530+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2025-12-07T03:26:36.563+0000] {taskinstance.py:3498} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-12-07T03:26:36.572+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

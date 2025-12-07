@@ -1,0 +1,17 @@
+[2025-12-07T03:27:02.254+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-12-07T03:27:02.312+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: car_prices_dag.bronze_to_silver manual__2025-12-07T03:25:10.725351+00:00 [queued]>
+[2025-12-07T03:27:02.325+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: car_prices_dag.bronze_to_silver manual__2025-12-07T03:25:10.725351+00:00 [queued]>
+[2025-12-07T03:27:02.326+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2025-12-07T03:27:02.911+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): bronze_to_silver> on 2025-12-07 03:25:10.725351+00:00
+[2025-12-07T03:27:02.949+0000] {standard_task_runner.py:63} INFO - Started process 472 to run task
+[2025-12-07T03:27:02.964+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'car_prices_dag', 'bronze_to_silver', 'manual__2025-12-07T03:25:10.725351+00:00', '--job-id', '5', '--raw', '--subdir', 'DAGS_FOLDER/car_prices_dag.py', '--cfg-path', '/tmp/tmphu436j3y']
+[2025-12-07T03:27:02.976+0000] {standard_task_runner.py:91} INFO - Job 5: Subtask bronze_to_silver
+[2025-12-07T03:27:04.365+0000] {task_command.py:426} INFO - Running <TaskInstance: car_prices_dag.bronze_to_silver manual__2025-12-07T03:25:10.725351+00:00 [running]> on host 78a1d2badd4f
+[2025-12-07T03:27:04.898+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='car_prices_dag' AIRFLOW_CTX_TASK_ID='bronze_to_silver' AIRFLOW_CTX_EXECUTION_DATE='2025-12-07T03:25:10.725351+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-12-07T03:25:10.725351+00:00'
+[2025-12-07T03:27:04.901+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-12-07T03:27:04.937+0000] {python.py:237} INFO - Done. Returned value was: None
+[2025-12-07T03:27:04.940+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-12-07T03:27:04.972+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=car_prices_dag, task_id=bronze_to_silver, run_id=manual__2025-12-07T03:25:10.725351+00:00, execution_date=20251207T032510, start_date=20251207T032702, end_date=20251207T032704
+[2025-12-07T03:27:05.669+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2025-12-07T03:27:05.751+0000] {taskinstance.py:3498} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-12-07T03:27:05.763+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

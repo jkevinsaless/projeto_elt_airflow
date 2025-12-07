@@ -1,0 +1,22 @@
+[2025-12-07T03:39:06.302+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-12-07T03:39:06.415+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: elt_projeto_final.silver_to_gold manual__2025-12-07T03:37:28.981663+00:00 [queued]>
+[2025-12-07T03:39:06.442+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: elt_projeto_final.silver_to_gold manual__2025-12-07T03:37:28.981663+00:00 [queued]>
+[2025-12-07T03:39:06.444+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2025-12-07T03:39:06.490+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): silver_to_gold> on 2025-12-07 03:37:28.981663+00:00
+[2025-12-07T03:39:06.527+0000] {standard_task_runner.py:63} INFO - Started process 682 to run task
+[2025-12-07T03:39:06.543+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'elt_projeto_final', 'silver_to_gold', 'manual__2025-12-07T03:37:28.981663+00:00', '--job-id', '10', '--raw', '--subdir', 'DAGS_FOLDER/car_prices_dag.py', '--cfg-path', '/tmp/tmp_84h5_on']
+[2025-12-07T03:39:06.547+0000] {standard_task_runner.py:91} INFO - Job 10: Subtask silver_to_gold
+[2025-12-07T03:39:06.806+0000] {task_command.py:426} INFO - Running <TaskInstance: elt_projeto_final.silver_to_gold manual__2025-12-07T03:37:28.981663+00:00 [running]> on host 78a1d2badd4f
+[2025-12-07T03:39:07.042+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='aluno' AIRFLOW_CTX_DAG_ID='elt_projeto_final' AIRFLOW_CTX_TASK_ID='silver_to_gold' AIRFLOW_CTX_EXECUTION_DATE='2025-12-07T03:37:28.981663+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-12-07T03:37:28.981663+00:00'
+[2025-12-07T03:39:07.044+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-12-07T03:39:07.422+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2025-12-07T03:39:07.427+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'python /opt/airflow/src/silver_to_gold.py']
+[2025-12-07T03:39:07.466+0000] {subprocess.py:86} INFO - Output:
+[2025-12-07T03:39:10.520+0000] {subprocess.py:93} INFO - Calculando KPIs (Gold)...
+[2025-12-07T03:39:10.522+0000] {subprocess.py:93} INFO - Tabela Gold gerada em: /opt/airflow/data/gold/agregado_vendas_marca.parquet
+[2025-12-07T03:39:10.603+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2025-12-07T03:39:10.612+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-12-07T03:39:10.665+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=elt_projeto_final, task_id=silver_to_gold, run_id=manual__2025-12-07T03:37:28.981663+00:00, execution_date=20251207T033728, start_date=20251207T033906, end_date=20251207T033910
+[2025-12-07T03:39:10.743+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2025-12-07T03:39:10.777+0000] {taskinstance.py:3498} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-12-07T03:39:10.779+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
